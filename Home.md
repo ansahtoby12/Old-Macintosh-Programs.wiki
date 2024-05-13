@@ -1,5 +1,2 @@
 # Welcome to the Old-Macintosh-Programs wiki!
-
-***
-3
-***
+### This github page was created for old programs that havn't been used for a long time.
